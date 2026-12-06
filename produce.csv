@@ -1,0 +1,94 @@
+id,name,category,farm,farmer,parish,price,unit,quantity
+1,Cassava,Root Crop,Mount Horne Farms,Marcus Joseph,St. Andrew,2.31,lb,205
+2,Cabbage,Vegetable,Mount Horne Farms,Marcus Joseph,St. Andrew,2.97,lb,280
+3,Chive,Herb,Mount Horne Farms,Marcus Joseph,St. Andrew,1.95,bunch,125
+4,Watermelon,Fruit,Mount Horne Farms,Marcus Joseph,St. Andrew,1.85,lb,265
+5,Passion Fruit,Fruit,Mount Horne Farms,Marcus Joseph,St. Andrew,7.00,lb,55
+6,Lime,Fruit,Mount Horne Farms,Marcus Joseph,St. Andrew,5.00,lb,150
+7,Yam,Root Crop,Grenville Green Acres,Denise Charles,St. Andrew,3.00,lb,280
+8,Eddoes,Root Crop,Grenville Green Acres,Denise Charles,St. Andrew,3.50,lb,135
+9,Sweet Pepper,Vegetable,Grenville Green Acres,Denise Charles,St. Andrew,4.50,lb,55
+10,Soursop,Fruit,Grenville Green Acres,Denise Charles,St. Andrew,6.00,lb,20
+11,Ginger,Root Crop,Grenville Green Acres,Denise Charles,St. Andrew,8.50,lb,75
+12,Pumpkin,Vegetable,Grenville Green Acres,Denise Charles,St. Andrew,2.01,lb,80
+13,Tomato,Vegetable,Concord Valley Produce,Anthony Francis,St. John,4.00,lb,40
+14,Chive,Herb,Concord Valley Produce,Anthony Francis,St. John,2.25,bunch,40
+15,Mango,Fruit,Concord Valley Produce,Anthony Francis,St. John,2.50,lb,140
+16,Lettuce,Vegetable,Concord Valley Produce,Anthony Francis,St. John,5.00,lb,65
+17,Celery,Vegetable,Concord Valley Produce,Anthony Francis,St. John,5.00,lb,60
+18,Ginger,Root Crop,Concord Valley Produce,Anthony Francis,St. John,8.00,lb,15
+19,Cabbage,Vegetable,Gouyave Garden,Patricia Noel,St. John,2.47,lb,175
+20,Papaya,Fruit,Gouyave Garden,Patricia Noel,St. John,2.57,lb,215
+21,Carrot,Vegetable,Gouyave Garden,Patricia Noel,St. John,3.00,lb,55
+22,Soursop,Fruit,Gouyave Garden,Patricia Noel,St. John,7.00,lb,50
+23,Eddoes,Root Crop,Gouyave Garden,Patricia Noel,St. John,3.50,lb,195
+24,Tomato,Vegetable,Belvidere Heights Farm,Kelvin Mitchell,St. George,3.50,lb,275
+25,Sweet Pepper,Vegetable,Belvidere Heights Farm,Kelvin Mitchell,St. George,4.50,lb,40
+26,Basil,Herb,Belvidere Heights Farm,Kelvin Mitchell,St. George,2.26,bunch,40
+27,Plantain,Fruit,Belvidere Heights Farm,Kelvin Mitchell,St. George,2.04,lb,120
+28,Passion Fruit,Fruit,Belvidere Heights Farm,Kelvin Mitchell,St. George,7.50,lb,15
+29,Banana,Fruit,Annandale Fresh,Sandra Baptiste,St. George,1.66,lb,290
+30,Chive,Herb,Annandale Fresh,Sandra Baptiste,St. George,1.99,bunch,125
+31,Dasheen,Root Crop,Annandale Fresh,Sandra Baptiste,St. George,3.00,lb,105
+32,Seasoning Pepper,Vegetable,Annandale Fresh,Sandra Baptiste,St. George,4.00,lb,45
+33,Thyme,Herb,Annandale Fresh,Sandra Baptiste,St. George,1.87,bunch,150
+34,Tomato,Vegetable,Annandale Fresh,Sandra Baptiste,St. George,3.00,lb,225
+35,Cassava,Root Crop,Springs Organic Farm,Rohan Phillip,St. George,1.79,lb,355
+36,Celery,Vegetable,Springs Organic Farm,Rohan Phillip,St. George,6.00,lb,40
+37,Cucumber,Vegetable,Springs Organic Farm,Rohan Phillip,St. George,1.97,lb,200
+38,Passion Fruit,Fruit,Springs Organic Farm,Rohan Phillip,St. George,7.00,lb,25
+39,Lime,Fruit,Springs Organic Farm,Rohan Phillip,St. George,4.50,lb,120
+40,Lime,Fruit,Mt. Moritz Growers,Janelle Regis,St. David,4.00,lb,160
+41,Carrot,Vegetable,Mt. Moritz Growers,Janelle Regis,St. David,3.50,lb,175
+42,Mango,Fruit,Mt. Moritz Growers,Janelle Regis,St. David,3.00,lb,290
+43,Cucumber,Vegetable,Mt. Moritz Growers,Janelle Regis,St. David,2.24,lb,40
+44,Passion Fruit,Fruit,Mt. Moritz Growers,Janelle Regis,St. David,6.50,lb,30
+45,Hot Pepper,Vegetable,Mt. Moritz Growers,Janelle Regis,St. David,5.50,lb,70
+46,Banana,Fruit,Perdmontemps Farm,Clive Thomas,St. David,1.42,lb,635
+47,Pigeon Peas,Staple,Perdmontemps Farm,Clive Thomas,St. David,8.00,lb,50
+48,Sweet Pepper,Vegetable,Perdmontemps Farm,Clive Thomas,St. David,5.00,lb,35
+49,Christophene,Vegetable,Perdmontemps Farm,Clive Thomas,St. David,1.74,lb,60
+50,Chive,Herb,Perdmontemps Farm,Clive Thomas,St. David,2.02,bunch,135
+51,Cucumber,Vegetable,Perdmontemps Farm,Clive Thomas,St. David,2.13,lb,65
+52,Tomato,Vegetable,Sauteurs Hillside,Marva Alexis,St. Patrick,3.50,lb,265
+53,Avocado,Fruit,Sauteurs Hillside,Marva Alexis,St. Patrick,4.00,each,70
+54,Banana,Fruit,Sauteurs Hillside,Marva Alexis,St. Patrick,1.74,lb,190
+55,Cassava,Root Crop,Sauteurs Hillside,Marva Alexis,St. Patrick,2.23,lb,75
+56,Watermelon,Fruit,Sauteurs Hillside,Marva Alexis,St. Patrick,1.41,lb,355
+57,Pineapple,Fruit,Sauteurs Hillside,Marva Alexis,St. Patrick,7.00,each,150
+58,Christophene,Vegetable,Sauteurs Hillside,Marva Alexis,St. Patrick,2.31,lb,235
+59,Pigeon Peas,Staple,Victoria Fields,Desmond Roberts,St. Mark,6.50,lb,65
+60,Mango,Fruit,Victoria Fields,Desmond Roberts,St. Mark,3.50,lb,90
+61,Golden Apple,Fruit,Victoria Fields,Desmond Roberts,St. Mark,4.00,lb,85
+62,Passion Fruit,Fruit,Victoria Fields,Desmond Roberts,St. Mark,7.00,lb,50
+63,Turmeric,Root Crop,Victoria Fields,Desmond Roberts,St. Mark,10.50,lb,10
+64,Plantain,Fruit,Tivoli Roots Farm,Alicia Benjamin,St. Mark,2.52,lb,285
+65,Yam,Root Crop,Tivoli Roots Farm,Alicia Benjamin,St. Mark,4.00,lb,285
+66,Sweet Pepper,Vegetable,Tivoli Roots Farm,Alicia Benjamin,St. Mark,5.50,lb,140
+67,Cinnamon Sticks,Spice,Tivoli Roots Farm,Alicia Benjamin,St. Mark,16.00,lb,5
+68,Tomato,Vegetable,Tivoli Roots Farm,Alicia Benjamin,St. Mark,4.00,lb,265
+69,Avocado,Fruit,Tivoli Roots Farm,Alicia Benjamin,St. Mark,3.50,each,115
+70,Seasoning Pepper,Vegetable,Tivoli Roots Farm,Alicia Benjamin,St. Mark,4.50,lb,50
+71,Melongen (Eggplant),Vegetable,Hillsborough Gardens,Errol Hosten,Carriacou & Petite Martinique,3.00,lb,100
+72,Banana,Fruit,Hillsborough Gardens,Errol Hosten,Carriacou & Petite Martinique,1.59,lb,250
+73,Soursop,Fruit,Hillsborough Gardens,Errol Hosten,Carriacou & Petite Martinique,5.50,lb,35
+74,Cassava,Root Crop,Hillsborough Gardens,Errol Hosten,Carriacou & Petite Martinique,1.77,lb,385
+75,Turmeric,Root Crop,Hillsborough Gardens,Errol Hosten,Carriacou & Petite Martinique,9.00,lb,40
+76,Sweet Potato,Root Crop,Windward Farm Co-op,Lorna Cox,Carriacou & Petite Martinique,2.37,lb,360
+77,Pumpkin,Vegetable,Windward Farm Co-op,Lorna Cox,Carriacou & Petite Martinique,1.74,lb,320
+78,Callaloo,Vegetable,Windward Farm Co-op,Lorna Cox,Carriacou & Petite Martinique,2.37,bunch,65
+79,Coconut,Staple,Windward Farm Co-op,Lorna Cox,Carriacou & Petite Martinique,2.19,each,290
+80,Breadfruit,Staple,Windward Farm Co-op,Lorna Cox,Carriacou & Petite Martinique,6.00,each,135
+81,Passion Fruit,Fruit,Telescope Estate,Neville Peters,St. Andrew,7.50,lb,25
+82,Eddoes,Root Crop,Telescope Estate,Neville Peters,St. Andrew,3.00,lb,60
+83,Tomato,Vegetable,Telescope Estate,Neville Peters,St. Andrew,3.50,lb,250
+84,Cocoa Beans,Spice,Telescope Estate,Neville Peters,St. Andrew,9.00,lb,185
+85,Coconut,Staple,Telescope Estate,Neville Peters,St. Andrew,2.95,each,215
+86,Hot Pepper,Vegetable,Telescope Estate,Neville Peters,St. Andrew,6.50,lb,60
+87,Golden Apple,Fruit,Telescope Estate,Neville Peters,St. Andrew,4.50,lb,120
+88,Callaloo,Vegetable,Woburn Market Garden,Shelly-Ann Forsyth,St. George,1.95,bunch,115
+89,Grapefruit,Fruit,Woburn Market Garden,Shelly-Ann Forsyth,St. George,2.08,lb,285
+90,Carrot,Vegetable,Woburn Market Garden,Shelly-Ann Forsyth,St. George,3.50,lb,50
+91,Thyme,Herb,Woburn Market Garden,Shelly-Ann Forsyth,St. George,2.12,bunch,35
+92,Pigeon Peas,Staple,Woburn Market Garden,Shelly-Ann Forsyth,St. George,7.50,lb,140
+93,Ginger,Root Crop,Woburn Market Garden,Shelly-Ann Forsyth,St. George,8.00,lb,75
